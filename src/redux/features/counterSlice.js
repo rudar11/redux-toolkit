@@ -1,6 +1,4 @@
-
 import { createSlice } from "@reduxjs/toolkit";
-
 const conterSlice = createSlice({
     name: "counter",
     initialState: {
@@ -20,5 +18,4 @@ const conterSlice = createSlice({
 });
 
 export const { increment, decrement , incremetbyamount } = conterSlice.actions;
-
 export default conterSlice.reducer;
